@@ -1,0 +1,5 @@
+Histogram_JS_dx=0.676900
+Histogram_JS_dy=0.634656
+Histogram_JS_logvel=0.625775
+Spectral_JS_vel=0.141576
+ACF_MAE_vel=0.049252

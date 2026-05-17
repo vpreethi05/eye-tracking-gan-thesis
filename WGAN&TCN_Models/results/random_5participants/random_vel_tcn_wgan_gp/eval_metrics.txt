@@ -1,0 +1,7 @@
+Histogram_JS_per_channel=[0.037356818897075574]
+Spectral_JS_per_channel=[0.033307052151410325]
+ACF_MAE_vel=0.040231791208273845
+Real_min=-2.028479
+Real_max=3.397712
+Gen_min=-4.006082
+Gen_max=3.993304

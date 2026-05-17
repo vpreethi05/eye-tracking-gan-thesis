@@ -1,0 +1,21 @@
+{
+  "model": "tcn_wgan_gp",
+  "timestamp": "2026-04-09T04:51:56.250132",
+  "epochs": 200,
+  "batch_size": 128,
+  "latent_dim": 256,
+  "lambda_gp": 10.0,
+  "lambda_spec": 0.05,
+  "lambda_hist": 1.0,
+  "hist_bins": 60,
+  "hist_sigma": 0.08,
+  "n_critic": 3,
+  "lr_g": 0.0001,
+  "lr_c": 5e-05,
+  "noise_std": 0.01,
+  "best_epoch": 77,
+  "best_spec_js": 0.06600671193166903,
+  "best_hist_loss": 0.04073016711256721,
+  "best_score": 0.10673687904423623,
+  "elapsed_sec": 4797.336178800091
+}

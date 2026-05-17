@@ -1,0 +1,24 @@
+{
+    "best_epoch": 181,
+    "best_spec_js": 0.06329079239213474,
+    "best_hist_loss": 0.021227904905875523,
+    "best_score": 0.08451869729801026,
+    "lambda_spec": 0.1,
+    "lambda_hist": 1.0,
+    "hist_bins": 60,
+    "hist_sigma": 0.08,
+    "n_critic": 1,
+    "lr_g": 0.0001,
+    "lr_d": 0.0001,
+    "betas": [
+        0.5,
+        0.9
+    ],
+    "latent_dim": 256,
+    "vel_channel_idx": 0,
+    "channel_weights": [
+        1.0
+    ],
+    "elapsed_sec": 598.2465421999805,
+    "timestamp": "2026-04-16T01:48:13.064078"
+}

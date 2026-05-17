@@ -1,0 +1,20 @@
+{
+  "model": "tcn_bce",
+  "timestamp": "2026-04-16T04:04:03.428462",
+  "epochs": 200,
+  "batch_size": 128,
+  "latent_dim": 256,
+  "lambda_spec": 0.05,
+  "lambda_hist": 1.0,
+  "hist_bins": 60,
+  "hist_sigma": 0.08,
+  "lr_g": 0.0001,
+  "lr_d": 0.0001,
+  "noise_std": 0.01,
+  "label_smoothing": 0.9,
+  "best_epoch": 176,
+  "best_spec_js": 0.017639479545463063,
+  "best_hist_loss": 0.0220764218452009,
+  "best_score": 0.039715901390663964,
+  "elapsed_sec": 1259.80755389994
+}
